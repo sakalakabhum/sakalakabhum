@@ -1,126 +1,290 @@
 <!-- ===================================================== -->
-<!--              ROSHAN'S DIGITAL UNIVERSE                -->
-<!--                  NEBULA EDITION                       -->
+<!--                                                       -->
+<!--               SAKALAKABHUM.DEV                        -->
+<!--                  NEBULA 3.1                           -->
+<!--                                                       -->
+<!--           CODE • CREATE • COLLABORATE • EVOLVE        -->
+<!--                                                       -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:4C1D95,100:7C3AED&height=230&section=header&text=ROSHAN.DEV&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Architecting%20Ideas%20Into%20Reality&descAlignY=57&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090014,45:4C1D95,100:06B6D4&amp;height=220&amp;section=header&amp;text=SAKALAKABHUM.DEV&amp;fontSize=44&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=Architecting%20Ideas%20Into%20Reality&amp;descAlignY=57&amp;descSize=18" width="100%" alt="SAKALAKABHUM.DEV"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Hello+World%2C+I'm+Roshan;Aspiring+Software+Engineer;Operating+System+Explorer;AI+%26+Technology+Enthusiast;Turning+Ideas+Into+Code;Welcome+To+My+Digital+Universe" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=21&amp;duration=2600&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Welcome+To+My+Digital+Universe;Developer+%7C+Creator+%7C+Innovator;Exploring+Systems+And+AI;Building+Beyond+Boundaries" alt="Animated introduction"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/DEVELOPER-IN_PROGRESS-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/DEVELOPER-IN_PROGRESS-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Developer in progress"/>
 
-<img src="https://img.shields.io/badge/LOCATION-NEPAL-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BASED_IN-NEPAL-EC4899?style=for-the-badge" alt="Nepal"/>
 
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-06B6D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-06B6D4?style=for-the-badge" alt="Always learning"/>
 
 <br/><br/>
 
-### 「 DREAM BEYOND LIMITS • BUILD BEYOND EXPECTATIONS 」
+<h3>「 DREAM BEYOND LIMITS • BUILD BEYOND EXPECTATIONS 」</h3>
 
 </div>
 
 ---
 
-# 🪐 01 // WHO AM I?
+<div align="center">
 
-```yaml
-identity:
-  name: Roshan
-  alias: "The Digital Architect"
-  location: Nepal 🇳🇵
-  role: Aspiring Software Engineer
+<h1>🤝 01 // THE BUILDERS' ALLIANCE</h1>
 
-personality:
-  - Curious Explorer
-  - Creative Problem Solver
-  - Technology Enthusiast
-  - Lifelong Learner
+<h3>💜 TWO DEVELOPERS. ONE UNIVERSE.</h3>
 
-passions:
-  - Operating System Development
-  - Artificial Intelligence
-  - Software Engineering
-  - Computer Science
-  - Building Real-World Solutions
+<i>Great ideas become greater when creative minds build together.</i>
 
-current_mission:
-  "Transform imagination into meaningful technology."
+<br/><br/>
 
-life_philosophy:
-  "Don't just use technology. Understand it. Build it."
+<table align="center">
+<tr>
+
+<td align="center" width="180">
+
+<a href="https://github.com/sakalakabhum">
+<img src="https://wsrv.nl/?url=github.com%2Fsakalakabhum.png&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle" width="110" height="110" alt="sakalakabhum circular avatar"/>
+</a>
+
+<br/><br/>
+
+<b>sakalakabhum</b>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/DEVELOPER-01-8B5CF6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Developer 01"/>
+
+</td>
+
+<td align="center" width="150">
+
+<h3>💜</h3>
+
+<b>BUILDING</b>
+
+<br/>
+
+<b>TOGETHER</b>
+
+<br/><br/>
+
+⚡
+
+</td>
+
+<td align="center" width="180">
+
+<a href="https://github.com/HszhdgOp">
+<img src="https://wsrv.nl/?url=github.com%2FHszhdgOp.png&amp;w=160&amp;h=160&amp;fit=cover&amp;mask=circle" width="110" height="110" alt="HszhdgOp circular avatar"/>
+</a>
+
+<br/><br/>
+
+<b>HszhdgOp</b>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/DEVELOPER-02-06B6D4?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Developer 02"/>
+
+</td>
+
+</tr>
+</table>
+
+<br/>
+
+<h3>⚡ sakalakabhum × HszhdgOp</h3>
+
+<b>THE DIGITAL ARCHITECTS</b>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2300&amp;pause=900&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Two+Minds.+One+Vision.;Friendship+Meets+Innovation;Learning+Together...;Building+Together...;Growing+Together..." alt="Animated collaboration"/>
+
+<br/><br/>
+
+<h3>🚀 OUR SHARED VISION</h3>
+
+🧠 <b>Learn Together</b>
+
+<br/><br/>
+
+💻 <b>Code Together</b>
+
+<br/><br/>
+
+🛠️ <b>Solve Problems Together</b>
+
+<br/><br/>
+
+🌍 <b>Build Meaningful Solutions</b>
+
+<br/><br/>
+
+⚡ <b>Grow Beyond Limits</b>
+
+<br/><br/>
+
+<i>"Alone, we can write code.<br/>
+Together, we can build something extraordinary."</i>
+
+<br/><br/>
+
+<a href="https://github.com/sakalakabhum">
+<img src="https://img.shields.io/badge/EXPLORE-sakalakabhum-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore sakalakabhum"/>
+</a>
+
+<a href="https://github.com/HszhdgOp">
+<img src="https://img.shields.io/badge/EXPLORE-HszhdgOp-06B6D4?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore HszhdgOp"/>
+</a>
+
+<br/><br/>
+
+<b>💜 FRIENDSHIP • CODE • COLLABORATION • INNOVATION 💙</b>
+
+</div>
+
+---
+
+<div align="center">
+
+<h1>🪐 02 // THE PERSON BEHIND THE CODE</h1>
+
+</div>
+
+```python
+class DigitalArchitect:
+
+    def __init__(self):
+        self.username = "sakalakabhum"
+        self.location = "Nepal"
+        self.role = "Aspiring Software Engineer"
+
+        self.languages = [
+            "C", "C++", "Python",
+            "Java", "HTML", "CSS"
+        ]
+
+        self.interests = [
+            "Operating Systems",
+            "Artificial Intelligence",
+            "Software Development",
+            "Computer Architecture"
+        ]
+
+        self.mindset = "Never Stop Learning"
+
+    def mission(self):
+        return "Build technology that matters"
+
+
+developer = DigitalArchitect()
+
+print(developer.mission())
 ```
 
-### 💜 A Little About Me
+<div align="center">
 
-I'm **Roshan**, a curious developer from Nepal who
-enjoys exploring how technology works beneath the surface.
+<h3>💜 A Little About Me</h3>
 
-I don't want to simply learn programming languages.
+I'm <b>sakalakabhum</b>, a curious developer from Nepal who enjoys exploring how technology works beneath the surface.
 
-I want to understand how computers think,
-how operating systems work,
-how networks connect people,
-and how artificial intelligence can improve lives.
+<br/><br/>
 
-My journey is about curiosity, experimentation,
-creativity, and continuous improvement.
+For me, programming is more than writing instructions for computers.
 
-> Every great system begins with a single line of code.
+<br/><br/>
+
+It's about understanding systems, solving problems, and turning imagination into reality.
+
+<br/><br/>
+
+I enjoy exploring:
+
+<br/><br/>
+
+🖥️ How operating systems work
+
+<br/>
+
+🧠 How artificial intelligence can solve problems
+
+<br/>
+
+🌐 How networks connect people
+
+<br/>
+
+⚙️ How software communicates with hardware
+
+<br/>
+
+🚀 How creative ideas become real applications
+
+<br/><br/>
+
+My journey is driven by curiosity, experimentation, creativity, and continuous improvement.
+
+<br/><br/>
+
+<i>Understand the system. Challenge the limits. Build something meaningful.</i>
+
+</div>
 
 ---
 
-# ⚡ 02 // TECHNOLOGY ARSENAL
+<div align="center">
+
+<h1>⚡ 03 // MY TECH UNIVERSE</h1>
+
+<h3>💻 Programming Languages</h3>
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css&amp;theme=dark&amp;perline=6" alt="Programming languages"/>
+
+<br/><br/>
+
+<h3>🛠️ Development Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&amp;theme=dark&amp;perline=5" alt="Development tools"/>
+
+<br/><br/>
+
+<h3>🌐 Technologies I'm Exploring</h3>
+
+<img src="https://skillicons.dev/icons?i=django,js,sqlite&amp;theme=dark" alt="Exploring technologies"/>
+
+<br/><br/>
+
+<h3>🧠 Areas of Interest</h3>
+
+</div>
+
+| Domain | Focus |
+|:---|:---|
+| 🖥️ Operating Systems | Kernels, bootloaders, system architecture |
+| 🤖 Artificial Intelligence | AI assistants and intelligent automation |
+| 🌐 Web Development | Modern web applications |
+| 🔐 Cybersecurity | Secure communication and systems |
+| 📡 Networking | Connectivity and communication |
+| 🧩 Software Engineering | Meaningful software solutions |
+
+---
 
 <div align="center">
 
-### 🧬 Programming Languages
+<h1>🚀 04 // PROJECT CONSTELLATION</h1>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css&theme=dark&perline=6"/>
+<h3>✨ IDEAS BECOME REAL THROUGH CODE</h3>
 
-<br/><br/>
-
-### 🛠️ Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,bash&theme=dark&perline=5"/>
-
-<br/><br/>
-
-### 🌐 Frameworks & Technologies I'm Exploring
-
-<img src="https://skillicons.dev/icons?i=django,js,sqlite&theme=dark&perline=3"/>
+<i>Every project represents another chapter of learning.</i>
 
 </div>
 
 <br/>
-
-### 🧠 Areas of Interest
-
-| Domain | My Interest |
-|:---|:---|
-| 🖥️ Operating Systems | Kernels, bootloaders, system architecture |
-| 🤖 Artificial Intelligence | AI assistants, intelligent automation |
-| 🌐 Web Development | Modern web applications |
-| 🔐 Cybersecurity | Secure systems and communication |
-| 📡 Networking | Communication and connectivity |
-| 🧩 Software Engineering | Designing meaningful software |
-
----
-
-# 🚀 03 // PROJECT CONSTELLATION
-
-<div align="center">
-
-### ✨ Ideas Become Real Through Code
-
-*Every project represents a new chapter of learning.*
-
-</div>
 
 ## 🖥️ PROJECT 001 // RUDRA OS
 
@@ -128,29 +292,27 @@ creativity, and continuous improvement.
 
 **Vision:** Understanding computers from the inside out.
 
-RudraOS is my exploration into the fascinating world
-of operating system development.
+RudraOS is my exploration into operating system development.
 
-Rather than only using existing operating systems,
-I'm learning how to build one from the ground up.
+Rather than only using existing operating systems, I'm learning how to build one from the ground up.
 
 ### 🔬 Development Areas
 
 - Bootloader architecture
-- Kernel development
+- Kernel programming
 - Command-line shell
 - Keyboard input handling
 - Low-level programming
 - System architecture
+- Memory management concepts
 
 ### 🛠️ Technologies
 
-`C` `Assembly` `Linux` `OS Development`
+`C` `Assembly` `Linux` `Operating Systems`
 
-**My Goal:**
+**Mission:**
 
-Create an educational operating system while
-developing a deeper understanding of computer science.
+Build an educational operating system while developing a deeper understanding of computer science.
 
 ---
 
@@ -160,21 +322,19 @@ developing a deeper understanding of computer science.
 
 **Vision:** Exploring better ways to connect people.
 
-RudraConnect is a messaging application concept
-focused on communication and connectivity.
+RudraConnect is a messaging application concept focused on modern communication and connectivity.
 
 ### 🔬 Areas of Exploration
 
 - Internet-based messaging
 - Bluetooth communication
-- Secure communication concepts
+- Secure communication
 - User-friendly interfaces
 - Application architecture
 
-**My Goal:**
+**Mission:**
 
-Explore how modern communication applications work
-and how connectivity can become more accessible.
+Explore how modern communication applications work and how connectivity can become more accessible.
 
 ---
 
@@ -184,13 +344,11 @@ and how connectivity can become more accessible.
 
 **Vision:** Simplifying everyday experiences.
 
-A QR-based restaurant ordering concept designed
-to make ordering food more convenient.
+A QR-based restaurant ordering concept designed to make ordering food more convenient.
 
 ### 💡 The Idea
 
-Customers scan a QR code to access a restaurant's
-digital menu without installing a separate app.
+Customers scan a QR code to access a restaurant's digital menu without installing a separate application.
 
 ### 🔬 Planned Features
 
@@ -200,9 +358,9 @@ digital menu without installing a separate app.
 - Order management
 - Mobile-friendly interface
 
-**My Goal:**
+**Mission:**
 
-Build practical solutions that solve everyday problems.
+Create practical solutions that solve everyday problems.
 
 ---
 
@@ -212,8 +370,7 @@ Build practical solutions that solve everyday problems.
 
 **Vision:** Technology that understands and assists.
 
-Exploring the possibilities of building a
-personalized AI assistant.
+Exploring the possibilities of building a personalized AI assistant.
 
 ### 🔬 Areas of Exploration
 
@@ -223,60 +380,66 @@ personalized AI assistant.
 - AI agent architecture
 - Context-aware responses
 
-**My Goal:**
+**Mission:**
 
-Create technology that helps make everyday
-digital experiences simpler and smarter.
+Create technology that makes everyday digital experiences simpler and smarter.
 
 ---
 
-# 🌌 04 // MY DEVELOPMENT PHILOSOPHY
-
 <div align="center">
 
-### 🧠 THINK DEEPER
+<h1>🌌 05 // MY DEVELOPMENT PHILOSOPHY</h1>
+
+<h3>🧠 THINK DEEPER</h3>
+
 Understand the problem before writing the solution.
 
-### ⚡ BUILD BRAVELY
+<h3>⚡ BUILD BRAVELY</h3>
+
 Don't be afraid to experiment with difficult ideas.
 
-### 🔥 FAIL FORWARD
-Every error is an opportunity to understand something new.
+<h3>🔥 FAIL FORWARD</h3>
 
-### 🚀 KEEP EVOLVING
+Every error is an opportunity to learn.
+
+<h3>🚀 KEEP EVOLVING</h3>
+
 Technology changes. Curiosity should never stop.
 
 <br/>
 
-> "I am not here to compete with other developers.
-> I am here to become better than the developer
-> I was yesterday."
+<b>"I am not here to compete with other developers.<br/>
+I am here to become better than the developer I was yesterday."</b>
 
 </div>
 
 ---
-
-# 📊 05 // GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sakalakabhum&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=FFFFFF"/>
+<h1>📊 06 // GITHUB COMMAND CENTER</h1>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakalakabhum&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sakalakabhum&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=FFFFFF" alt="GitHub statistics"/>
 
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=sakalakabhum&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=EC4899&currStreakLabel=A78BFA"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakalakabhum&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=FFFFFF" alt="Top languages"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sakalakabhum&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="95%"/>
+<img src="https://streak-stats.demolab.com?user=sakalakabhum&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=8B5CF6&amp;fire=EC4899&amp;currStreakLabel=A78BFA" alt="GitHub streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sakalakabhum&amp;bg_color=0D1117&amp;color=A78BFA&amp;line=8B5CF6&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" width="95%" alt="Contribution activity graph"/>
 
 </div>
 
 ---
 
-# 🗺️ 06 // THE DEVELOPER ROADMAP
+<div align="center">
+
+<h1>🗺️ 07 // THE DEVELOPER ROADMAP</h1>
+
+</div>
 
 ### 🌱 FOUNDATION
 
@@ -291,8 +454,8 @@ Technology changes. Curiosity should never stop.
 - [x] Explore bootloader development
 - [x] Experiment with kernel programming
 - [x] Build basic shell functionality
-- [ ] Explore memory management in depth
-- [ ] Study process scheduling
+- [ ] Study memory management
+- [ ] Explore process scheduling
 - [ ] Develop filesystem concepts
 
 ### 🤖 ARTIFICIAL INTELLIGENCE
@@ -300,22 +463,24 @@ Technology changes. Curiosity should never stop.
 - [ ] Strengthen Python for AI
 - [ ] Study machine learning fundamentals
 - [ ] Explore language models
-- [ ] Develop AI agent prototypes
-- [ ] Build personalized automation tools
+- [ ] Build AI agent prototypes
+- [ ] Develop intelligent automation
 
 ### 🚀 FUTURE AMBITIONS
 
-- [ ] Contribute to open-source software
-- [ ] Develop production-ready applications
+- [ ] Contribute to open-source projects
+- [ ] Build production-ready applications
 - [ ] Explore advanced computer architecture
-- [ ] Build technology with real-world impact
-- [ ] Become a highly skilled software engineer
+- [ ] Create technology with real-world impact
+- [ ] Become a skilled software engineer
 
 ---
 
-# 🏆 07 // DEVELOPER MILESTONES
-
 <div align="center">
+
+<h1>🏆 08 // DEVELOPER MILESTONES</h1>
+
+</div>
 
 | Milestone | Journey |
 |:---:|:---|
@@ -326,82 +491,100 @@ Technology changes. Curiosity should never stop.
 | 🤖 | Learning about artificial intelligence |
 | 🚀 | Continuously building new ideas |
 
-</div>
-
 ---
 
-# 💭 08 // THOUGHTS FROM MY TERMINAL
+<div align="center">
+
+<h1>💭 09 // INSIDE MY TERMINAL</h1>
+
+</div>
 
 ```bash
-$ whoami
-> Roshan
+sakalakabhum@universe:~$ whoami
+
 > Developer in progress
 > Curious by nature
+> Building beyond boundaries
 
-$ cat mission.txt
+
+sakalakabhum@universe:~$ cat mission.txt
+
 > Learn something new.
 > Build something meaningful.
 > Never stop improving.
 
-$ ./future.sh
-> Initializing dreams...
-> Loading creativity...
-> Compiling possibilities...
-> Building the future...
+
+sakalakabhum@universe:~$ ./future.sh
+
+[+] Loading creativity...
+[+] Initializing ideas...
+[+] Compiling dreams...
+[+] Building possibilities...
 
 [SUCCESS] The journey continues.
 ```
 
 ---
 
-# 🌍 09 // BEYOND THE CODE
+<div align="center">
 
-Technology is powerful.
+<h1>🌍 10 // BEYOND THE CODE</h1>
 
-But what truly matters is what we create with it.
+Technology becomes meaningful when it helps people.
 
-I believe the most meaningful projects are those
-that solve problems, inspire curiosity,
-and make life better for people.
+<br/><br/>
 
-Coming from Nepal, I'm especially interested
-in exploring how technology can create opportunities
-and solve challenges within our communities.
+I believe the most valuable projects are those that solve real problems, inspire curiosity, and improve lives.
+
+<br/><br/>
+
+Coming from Nepal, I'm interested in exploring how technology can create opportunities and solve challenges within our communities.
+
+<br/><br/>
 
 My ambition isn't simply to write more code.
 
-**It's to create something worth building.**
+<br/><br/>
+
+<b>It's to create something worth building.</b>
+
+</div>
 
 ---
 
-# 🤝 10 // CONNECT WITH MY UNIVERSE
-
 <div align="center">
 
-### Let's Learn, Build & Innovate Together!
+<h1>🌠 11 // THE NEXT CHAPTER</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=1200&amp;color=BD93F9&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=The+Future+Is+Not+Written...;We+Are+Here+To+Build+It.;One+Project+At+A+Time." alt="Animated closing message"/>
+
+<br/><br/>
+
+<h3>💜 THANK YOU FOR EXPLORING MY UNIVERSE</h3>
 
 <a href="https://github.com/sakalakabhum">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW_MY_JOURNEY-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/FOLLOW-sakalakabhum-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow sakalakabhum"/>
+</a>
+
+<a href="https://github.com/HszhdgOp">
+<img src="https://img.shields.io/badge/BUILDING_PARTNER-HszhdgOp-06B6D4?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Building partner"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sakalakabhum&label=PROFILE+EXPLORERS&color=7C3AED&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=sakalakabhum&amp;label=UNIVERSE+EXPLORERS&amp;color=7C3AED&amp;style=for-the-badge" alt="Profile views"/>
 
 <br/><br/>
 
-### ✨ THANK YOU FOR VISITING ✨
+<i>"The universe is full of possibilities.<br/>
+We're here to code a few of them into existence."</i>
 
-*"The universe is full of possibilities.*
+<br/><br/>
 
-*I'm just here to code a few of them into existence."*
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:06B6D4,45:7C3AED,100:090014&amp;height=140&amp;section=footer" width="100%" alt="Nebula footer"/>
 
-<br/>
+<h3>💜 SAKALAKABHUM.DEV</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4C1D95,100:090014&height=130&section=footer" width="100%"/>
-
-### 💜 ROSHAN.DEV
-
-**CODE • CREATE • INNOVATE • EVOLVE**
+<b>CODE • CREATE • COLLABORATE • EVOLVE</b>
 
 </div>
